@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="schedule">
+      <header class="header">
+        <h1>Weekly Class Schedule</h1>
+        <span class="badge">Group 201</span>
+      </header>
+
+      <div class="grid-schedule">
+        <div class="col-header time">Time</div>
+        <div class="col-header">Monday</div>
+        <div class="col-header">Tuesday</div>
+        <div class="col-header">Wednesday</div>
+        <div class="col-header">Thursday</div>
+        <div class="col-header">Friday</div>
+
+        <div class="time-slot" style="grid-column: 1; grid-row: 2">09:00</div>
+        <div class="time-slot" style="grid-column: 1; grid-row: 3">10:00</div>
+        <div class="time-slot" style="grid-column: 1; grid-row: 4">11:00</div>
+        <div class="time-slot" style="grid-column: 1; grid-row: 5">12:00</div>
+
+        <div class="emypty" style="grid-column: 2; grid-row: 4"></div>
+        <div class="emypty" style="grid-column: 2; grid-row: 5"></div>
+
+        <div class="emypty" style="grid-column: 3; grid-row: 3"></div>
+
+        <div class="emypty" style="grid-column: 4; grid-row: 2"></div>
+        <div class="emypty" style="grid-column: 4; grid-row: 5"></div>
+
+        <div class="emypty" style="grid-column: 5; grid-row: 3"></div>
+        <div class="emypty" style="grid-column: 5; grid-row: 5"></div>
+
+        <div class="emypty" style="grid-column: 6; grid-row: 4"></div>
+
+        <article
+          class="course mint"
+          style="grid-column: 2; grid-row: 2 / span 2"
+        >
+          <div class="title">HTML &amp; CSS</div>
+          <div class="room">Room 201</div>
+        </article>
+
+        <article class="course mint" style="grid-column: 2; grid-row: 4">
+          <div class="title">English</div>
+          <div class="room">Room 104</div>
+        </article>
+
+        <article class="course purple" style="grid-column: 3; grid-row: 2">
+          <div class="title">Math</div>
+          <div class="room">Room 102</div>
+        </article>
+
+        <article
+          class="course peach"
+          style="grid-column: 3; grid-row: 4 / span 2"
+        >
+          <div class="title">JavaScript</div>
+          <div class="room">Lab 3</div>
+        </article>
+
+        <article
+          class="course mint"
+          style="grid-column: 4; grid-row: 3 / span 2"
+        >
+          <div class="title">Database</div>
+          <div class="room">Lab 1</div>
+        </article>
+
+        <article class="course purple" style="grid-column: 5; grid-row: 2">
+          <div class="title">Math</div>
+          <div class="room">Room 102</div>
+        </article>
+
+        <article class="course mint" style="grid-column: 5; grid-row: 4">
+          <div class="title">English</div>
+          <div class="room">Room 104</div>
+        </article>
+
+        <article
+          class="course blue"
+          style="grid-column: 6; grid-row: 2 / span 2"
+        >
+          <div class="title">Web Design</div>
+          <div class="room">Lab 2</div>
+        </article>
+
+        <article class="course mint" style="grid-column: 6; grid-row: 5">
+          <div class="title">Database</div>
+          <div class="room">Lab 1</div>
+        </article>
+      </div>
+    </div>
+  </body>
+</html>
