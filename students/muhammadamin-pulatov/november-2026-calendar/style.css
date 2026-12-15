@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px;
+  display: grid;
+  place-items: center;
+  background: #f7f7f5;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.calendar {
+  width: 100%;
+  max-width: 1050px;
+  padding: 24px;
+  background: #ffffff;
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+
+.calendar-header h1,
+.calendar-header span {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.calendar-header span {
+  color: #b51f2e;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.weekdays {
+  margin-bottom: 10px;
+  color: #55585d;
+  text-align: center;
+  font-size: 20px;
+}
+
+.days > div {
+  min-height: 100px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid #262626;
+  border-radius: 20px;
+  font-size: 34px;
+  font-weight: 300;
+}
+
+.days .weekend {
+  border-color: #b51f2e;
+  color: #a51d2a;
+}
+
+.days .outside {
+  border-color: #e1e1dc;
+  color: #c9c9c4;
+}
